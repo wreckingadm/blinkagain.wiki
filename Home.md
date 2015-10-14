@@ -1,1 +1,1 @@
-Welcome to the blink-dammit wiki!
+Welcome to the blinkagain wiki!
